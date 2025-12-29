@@ -1,0 +1,10 @@
+{
+  "product_a": {
+    "name": "GlowBoost Vitamin C Serum",
+    "price": 699
+  },
+  "product_b": {
+    "name": "RadiantSkin Serum",
+    "price": 799
+  }
+}
