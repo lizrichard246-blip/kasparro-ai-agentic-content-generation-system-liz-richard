@@ -32,3 +32,10 @@ Each agent has clearly defined inputs and outputs, ensuring modularity and reusa
 [FAQ | Product | Comparison Agents]
       ↓
 [JSON Outputs]
+
+## Agentic Architecture
+The system is implemented using an orchestrator-based multi-agent architecture.
+Each agent is autonomous and exposes a `handle(task)` interface.
+The orchestrator dynamically coordinates agent execution through task passing,
+ensuring clear separation of responsibilities and extensibility.
+
